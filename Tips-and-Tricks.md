@@ -1,5 +1,3 @@
-## Tips and Tricks
-
 - Run only a part of variant calling step
 
 OPTIONAL: In case, you want to rerun the above analysis with different variant call/filter parameters (i.e skip the read cleaning, alignment and post-alignment steps), you can do it as follows:
