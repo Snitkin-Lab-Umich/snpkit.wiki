@@ -1,5 +1,3 @@
-## Customizing Config file:
-
 By default, the pipeline uses config file that comes with the pipeline. Make sure to edit this config file or copy it to your local system, edit it and provide path of this edited config file with -config argument.
 
 ```
