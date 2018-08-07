@@ -1,5 +1,3 @@
-## Installation
-
 The dependencies are already installed in Snitkin lab bin_group folder:
 
 ```
