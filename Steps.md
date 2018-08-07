@@ -1,6 +1,3 @@
-## Steps
-
-
 ![alt tag](https://github.com/alipirani88/variant_calling_pipeline/blob/master/pipeline.png)
 
 Pipeline is divided into three individual steps(-steps option) which should be run in sequential order. 
