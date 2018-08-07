@@ -1,1 +1,1 @@
-**wiki**
+**Variant Calling and core SNP diagnostics Pipeline**
