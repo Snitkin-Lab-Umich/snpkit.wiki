@@ -1,5 +1,3 @@
-## Output Files
-
 All the final results from report step will be saved under date_time_core_results directory under the output folder. 
 
 
