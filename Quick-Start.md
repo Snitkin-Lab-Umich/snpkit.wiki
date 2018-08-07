@@ -1,5 +1,3 @@
-## Quick Start
-
 Assuming you want to generate core snps for more than a few hundred samples and run the analysis in parallel on cluster(Time and memory efficient). The default pbs resources used for parallel jobs are: 
 
 ```
