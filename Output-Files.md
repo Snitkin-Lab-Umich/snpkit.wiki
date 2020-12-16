@@ -61,14 +61,15 @@ The different status codes are:
 
 | Code | Description |
 | --------- | ----------- |
-| -1 | unmapped |
-| 0  | reference allele |
-| 1  | core |
-| 2  | filtered |
-| 3  | non-core or true variant but filtered out due to another sample |
-| -2 | Phage Region |
-| -3 | FQ Region Masked |
-| -4 | MQ Region Masked |
+| -1 | Unmapped base denoted by a dash "-" |
+| 0  | Reference allele base |
+| 1  | Core SNP |
+| 2  | SNP called but filtered by hard variant filter |
+| 3  | Non-core or True variant in this sample but filtered out due to it being filtered in another sample |
+| 4  | SNP proximate to an Indel masked with an N |
+| -2 | Phage Region Masked with an N |
+| -3 | FQ Region Masked with an N |
+| -4 | MQ Region Masked with an N |
 
 
 Some toy examples of how codes are arranged for different type of variants and how they would be represented in allele matrix is shown below:
