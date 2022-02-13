@@ -1,4 +1,4 @@
-**Variant Calling and core SNP diagnostics Pipeline**
+**SNPKIT**
 
 * [Synopsis](https://github.com/alipirani88/variant_calling_pipeline/wiki)
 * [Output Files](https://github.com/alipirani88/variant_calling_pipeline/wiki/Output-Files)
