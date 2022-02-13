@@ -1,4 +1,4 @@
-# Variant Calling and core SNP diagnostics Pipeline
+# SNPKIT
 
 ## Synopsis
 
